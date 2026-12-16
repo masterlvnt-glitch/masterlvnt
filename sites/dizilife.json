@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "dizilife",
-  "name": "dizi.life",
+  "name": "DİZİLİFE",
   "mainUrl": "https://dizi90.life",
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ara?q={query}",
