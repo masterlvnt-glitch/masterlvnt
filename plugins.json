@@ -62,6 +62,27 @@
         "name": "HDFILMCEHENNEMI"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizi90.life&sz=128",
+        "fileHash": "sha256-0d91613c234e43c4dbc5d8d75343b20cce65b5a6247a654fd3014939e2bf5c64",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
+        "fileSize": 294418,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "masterlvnt"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 23001,
+        "internalName": "MASTRONLINEPaket",
+        "description": "4 siteli paket: D\u0130Z\u0130L\u0130FE, FULLHDF\u0130LM\u0130ZLESENE, HDF\u0130LMCEHENNEM\u0130, SELCUKFL\u0130X \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/MASTRONLINEPaket.cs3",
+        "name": "MASTRONLINEPaket"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
         "fileHash": "sha256-e953e5b7d3aabd68745ef4e5fe235d6dea25416021948e51f71cc201a44a09be",
         "apiVersion": 1,
@@ -81,26 +102,5 @@
         "description": "SELCUKFL\u0130X (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/SELCUKFLIX.cs3",
         "name": "SELCUKFLIX"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
-        "fileHash": "sha256-ba233226c66a0878219e3752ae1aaa9960c4f5104640f014c6c1a085129b679f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 291188,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "masterlvnt"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 23001,
-        "internalName": "Webteizle",
-        "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/Webteizle.cs3",
-        "name": "Webteizle"
     }
 ]
