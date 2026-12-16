@@ -60,5 +60,26 @@
         "description": "HDF\u0130LMCEHENNEM\u0130 (hdcehennemi.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/HDFILMCEHENNEMI.cs3",
         "name": "HDFILMCEHENNEMI"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+        "fileHash": "sha256-d9c4577bde7d1d70132cb8a397eb476d41473ee2f70c34aadef091c0ecf9a87a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
+        "fileSize": 291217,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "masterlvnt"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Selcukflix",
+        "description": "Selcukflix (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/Selcukflix.cs3",
+        "name": "Selcukflix"
     }
 ]
