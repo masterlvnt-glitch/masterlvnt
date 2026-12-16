@@ -15,3 +15,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt
 - **HDFİLMCEHENNEMİ** — https://hdcehennemi.com
 - **SELCUKFLİX** — https://selcukflix.app
 
+## Paketler
+- **MASTRONLİNE**: dizilife, fullhdfilmizlesene, hdfilmcehennemi, selcukflix
