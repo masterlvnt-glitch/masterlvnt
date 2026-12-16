@@ -9,8 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/manifest.json`
 
-## Siteler (4)
+## Siteler (3)
 - DİZİLİFE — https://dizi90.life
 - FULLHDFİLMİZLESENE — https://www.fullhdfilmizlesene.now
 - HDFİLMCEHENNEMİ — https://hdcehennemi.com
-- Selcukflix — https://selcukflix.app
