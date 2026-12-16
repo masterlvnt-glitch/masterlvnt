@@ -1,14 +1,15 @@
 {
-  "builtAt": "2026-12-16T17:23:52.909Z",
+  "builtAt": "2026-12-16T17:30:44.598Z",
   "repo": "masterlvnt-glitch/masterlvnt",
-  "sites": 4,
+  "sites": 5,
   "bundles": 0,
   "cloudstreamModules": [
     "DIZILIFE",
     "FULLHDFILMIZLESENE",
     "HDFILMCEHENNEMI",
-    "SELCUKFLIX"
+    "SELCUKFLIX",
+    "Webteizle"
   ],
-  "nuvioProviders": 4,
+  "nuvioProviders": 5,
   "errors": []
 }
