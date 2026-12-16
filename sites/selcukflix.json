@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "selcukflix",
-  "name": "Selcukflix",
+  "name": "SELCUKFLİX",
   "mainUrl": "https://selcukflix.app",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",

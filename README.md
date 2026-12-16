@@ -13,4 +13,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - DİZİLİFE — https://dizi90.life
 - FULLHDFİLMİZLESENE — https://www.fullhdfilmizlesene.now
 - HDFİLMCEHENNEMİ — https://hdcehennemi.com
-- Selcukflix — https://selcukflix.app
+- SELCUKFLİX — https://selcukflix.app
