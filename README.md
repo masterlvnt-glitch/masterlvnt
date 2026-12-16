@@ -13,4 +13,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt
 - **DİZİLİFE** — https://dizi90.life
 - **FULLHDFİLMİZLESENE** — https://www.fullhdfilmizlesene.now
 - **HDFİLMCEHENNEMİ** — https://hdcehennemi.com
+- **Selcukflix** — https://selcukflix.app
 
