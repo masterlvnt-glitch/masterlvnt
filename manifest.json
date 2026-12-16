@@ -5,6 +5,27 @@
   "author": "masterlvnt",
   "scrapers": [
     {
+      "id": "dizilife",
+      "name": "DİZİLİFE",
+      "description": "dizi90.life — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "masterlvnt",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizilife.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizi90.life&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "fullhdfilmizlesene",
       "name": "FULLHDFİLMİZLESENE",
       "description": "fullhdfilmizlesene.now — Pêvek ile üretildi · Pêvek ile yapılmıştır",

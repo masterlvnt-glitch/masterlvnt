@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/masterlvnt-gli
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/manifest.json`
 
 ## Siteler
+- **DİZİLİFE** — https://dizi90.life
 - **FULLHDFİLMİZLESENE** — https://www.fullhdfilmizlesene.now
 - **HDFİLMCEHENNEMİ** — https://hdcehennemi.com
 
