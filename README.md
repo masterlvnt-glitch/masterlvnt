@@ -14,3 +14,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - FULLHDFİLMİZLESENE — https://www.fullhdfilmizlesene.now
 - HDFİLMCEHENNEMİ — https://hdcehennemi.com
 - SELCUKFLİX — https://selcukflix.app
+
+## Paketler
+- MASTRONLİNE: dizilife, fullhdfilmizlesene, hdfilmcehennemi, selcukflix
