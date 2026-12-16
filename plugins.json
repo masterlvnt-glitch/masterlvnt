@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizi90.life&sz=128",
+        "fileHash": "sha256-4f7c924bbcf6453e23e4498983474ea69fb2a167cd388bcb91bffa09b2a54704",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
+        "fileSize": 291707,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "masterlvnt"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "DIZILIFE",
+        "description": "D\u0130Z\u0130L\u0130FE (dizi90.life) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/DIZILIFE.cs3",
+        "name": "DIZILIFE"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
         "fileHash": "sha256-a7e2f5c6dd73b60e4021bb580e4de272614e8de55d19d1a0eb5ae129d96777cf",
         "apiVersion": 1,
