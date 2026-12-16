@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
@@ -67,7 +67,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["four.pichive.online"],
     "ajax": [],
     "prefer": [],
     "only": false,
