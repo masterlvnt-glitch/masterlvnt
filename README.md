@@ -12,5 +12,3 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt
 ## Siteler
 - **GEIL.TO** — https://geil.to
 
-## Paketler
-- **MASTER TV**: geilto

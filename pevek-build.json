@@ -1,11 +1,10 @@
 {
-  "builtAt": "2026-12-17T19:19:25.853Z",
+  "builtAt": "2026-12-17T19:28:21.663Z",
   "repo": "masterlvnt-glitch/masterlvnt",
   "sites": 1,
-  "bundles": 1,
+  "bundles": 0,
   "cloudstreamModules": [
-    "GEILTO",
-    "MASTERTVPaket"
+    "GEILTO"
   ],
   "nuvioProviders": 1,
   "errors": [],
