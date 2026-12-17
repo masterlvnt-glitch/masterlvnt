@@ -1,106 +1,42 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizi90.life&sz=128",
-        "fileHash": "sha256-4f7c924bbcf6453e23e4498983474ea69fb2a167cd388bcb91bffa09b2a54704",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=geil.to&sz=128",
+        "fileHash": "sha256-54ba494868154ad52cc3046136ef0f66c5321781b1bec132c5739a235cc286d8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 291707,
+        "fileSize": 330981,
         "status": 1,
-        "language": "tr",
+        "language": "en",
         "authors": [
-            "masterlvnt"
+            "User Master"
         ],
         "tvTypes": [
-            "TvSeries"
+            "Live"
         ],
-        "version": 23002,
-        "internalName": "DIZILIFE",
-        "description": "D\u0130Z\u0130L\u0130FE (dizi90.life) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/DIZILIFE.cs3",
-        "name": "DIZILIFE"
+        "version": 28004,
+        "internalName": "GEILTO",
+        "description": "GEIL.TO (geil.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/GEILTO.cs3",
+        "name": "GEILTO"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
-        "fileHash": "sha256-a7e2f5c6dd73b60e4021bb580e4de272614e8de55d19d1a0eb5ae129d96777cf",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=geil.to&sz=128",
+        "fileHash": "sha256-b6bb0becd312624bc497a8e3c9a8a8d832ba5b330c658f14c3770ec71f304a81",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 291636,
+        "fileSize": 331153,
         "status": 1,
-        "language": "tr",
+        "language": "en",
         "authors": [
-            "masterlvnt"
+            "User Master"
         ],
         "tvTypes": [
-            "Movie",
-            "TvSeries"
+            "Live"
         ],
-        "version": 23005,
-        "internalName": "FULLHDFILMIZLESENE",
-        "description": "FULLHDF\u0130LM\u0130ZLESENE (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/FULLHDFILMIZLESENE.cs3",
-        "name": "FULLHDFILMIZLESENE"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdcehennemi.com&sz=128",
-        "fileHash": "sha256-99a02d83c9478e4a5b7a5bc72d6ef515a6ae983ca894394edab8e7e1cab50b95",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 291692,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "masterlvnt"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 23003,
-        "internalName": "HDFILMCEHENNEMI",
-        "description": "HDF\u0130LMCEHENNEM\u0130 (hdcehennemi.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/HDFILMCEHENNEMI.cs3",
-        "name": "HDFILMCEHENNEMI"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizi90.life&sz=128",
-        "fileHash": "sha256-0d91613c234e43c4dbc5d8d75343b20cce65b5a6247a654fd3014939e2bf5c64",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 294418,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "masterlvnt"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 23001,
-        "internalName": "MASTRONLINEPaket",
-        "description": "4 siteli paket: D\u0130Z\u0130L\u0130FE, FULLHDF\u0130LM\u0130ZLESENE, HDF\u0130LMCEHENNEM\u0130, SELCUKFL\u0130X \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/MASTRONLINEPaket.cs3",
-        "name": "MASTRONLINEPaket"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
-        "fileHash": "sha256-e953e5b7d3aabd68745ef4e5fe235d6dea25416021948e51f71cc201a44a09be",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 291285,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "masterlvnt"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 23004,
-        "internalName": "SELCUKFLIX",
-        "description": "SELCUKFL\u0130X (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/SELCUKFLIX.cs3",
-        "name": "SELCUKFLIX"
+        "version": 28001,
+        "internalName": "MASTERTVPaket",
+        "description": "1 siteli paket: GEIL.TO \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/MASTERTVPaket.cs3",
+        "name": "MASTERTVPaket"
     }
 ]
