@@ -18,25 +18,5 @@
         "description": "GEIL.TO (geil.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/GEILTO.cs3",
         "name": "GEILTO"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=geil.to&sz=128",
-        "fileHash": "sha256-b6bb0becd312624bc497a8e3c9a8a8d832ba5b330c658f14c3770ec71f304a81",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/masterlvnt-glitch/masterlvnt",
-        "fileSize": 331153,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "User Master"
-        ],
-        "tvTypes": [
-            "Live"
-        ],
-        "version": 28001,
-        "internalName": "MASTERTVPaket",
-        "description": "1 siteli paket: GEIL.TO \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/MASTERTVPaket.cs3",
-        "name": "MASTERTVPaket"
     }
 ]
