@@ -1,4 +1,4 @@
-# MASTERLVNT
+# MasterTV
 
 Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır
 
@@ -10,10 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/masterlvnt-gli
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/masterlvnt-glitch/masterlvnt/builds/manifest.json`
 
 ## Siteler
-- **DİZİLİFE** — https://dizi90.life
-- **FULLHDFİLMİZLESENE** — https://www.fullhdfilmizlesene.now
-- **HDFİLMCEHENNEMİ** — https://hdcehennemi.com
-- **SELCUKFLİX** — https://selcukflix.app
+- **GEIL.TO** — https://geil.to
 
 ## Paketler
-- **MASTRONLİNE**: dizilife, fullhdfilmizlesene, hdfilmcehennemi, selcukflix
+- **MASTER TV**: geilto
