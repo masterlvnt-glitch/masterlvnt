@@ -4,9 +4,9 @@
   "name": "GEIL.TO",
   "mainUrl": "https://geil.to",
   "lang": "en",
-  "types": ["Live"],
+  "types": ["Live", "Documentary", "Movie", "TvSeries", "Anime", "Music"],
   "iconUrl": "",
-  "version": 4,
+  "version": 10,
   "headers": {},
   "search": {
     "url": "{mainUrl}/mhub-addon.json?region=TR&language=tr",
@@ -61,7 +61,7 @@
     "chainPage": null
   },
   "nuvio": {
-    "enabled": true
+    "enabled": false
   },
   "liveUrl": null,
   "m3u": null
